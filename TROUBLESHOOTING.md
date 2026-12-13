@@ -1,31 +1,22 @@
-# Day 02 – Troubleshooting Log
+## Issue 5: Jenkins Suggested Plugin Installation Failure
 
-## Issue 1: GitHub Repository Not Found
+**Problem:** Some plugins, including Pipeline, failed during initial setup.
 
-**Problem:** Git push failed with repository not found.
+**Resolution:** Completed Jenkins setup and installed the missing plugins through Plugin Manager.
 
-**Cause:** The remote GitHub repository had not yet been created.
+## Issue 6: Jenkins Pipeline Command Compatibility
 
-**Resolution:** Created the repository on GitHub and pushed the existing local commit.
+**Problem:** The initial Jenkinsfile used Windows bat commands.
 
-## Issue 2: Missing Node.js Application Files
+**Cause:** Jenkins was running inside a Linux Docker container.
 
-**Problem:** package.json was missing from the Day 02 folder.
+**Resolution:** Replaced Windows bat commands with Linux sh commands.
 
-**Cause:** Only Jenkinsfile and README.md had initially been created.
+## Final Verification
 
-**Resolution:** Copied the application source files from Day 01 into the separate Day 02 project folder.
-
-## Issue 3: Jenkins Container Setup
-
-**Problem:** Jenkins was not initially available locally.
-
-**Resolution:** Downloaded the Jenkins Docker image and started the container using a persistent Docker volume.
-
-## Issue 4: Linux and Windows Pipeline Commands
-
-**Problem:** Initial Jenkinsfile used Windows bat commands.
-
-**Cause:** Jenkins runs inside a Linux Docker container.
-
-**Resolution:** Replaced bat commands with Linux sh commands.
+- Jenkins container started successfully.
+- Git and Pipeline plugins configured.
+- NodeJS tool configured.
+- GitHub repository connected.
+- Jenkins Build #1 completed successfully.
+- Console output showed: Finished: SUCCESS.

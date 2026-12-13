@@ -1,76 +1,83 @@
 # Day 02 – Jenkins CI/CD Pipeline
 
-## Overview
+## Project Overview
 
-This project demonstrates Continuous Integration (CI) using Jenkins to automate the testing and validation of a Node.js application.
+Implemented a Continuous Integration pipeline using Jenkins to automate testing and validation of a Node.js application.
 
-The pipeline retrieves source code from GitHub, installs dependencies, executes automated tests, and validates application files.
-
-## Objectives
-
-- Understand Jenkins architecture and CI/CD.
-- Create a declarative Jenkins pipeline.
-- Integrate Jenkins with GitHub.
-- Automate Node.js dependency installation.
-- Execute automated tests through Jenkins.
-- Understand pipeline stages and build failures.
+Jenkins retrieves source code from GitHub, installs dependencies, executes automated tests, and validates application files.
 
 ## Technology Stack
 
-- Jenkins
-- Docker
+- Jenkins (Docker)
 - Node.js 24
 - Express.js
-- Jest
-- Supertest
+- Jest and Supertest
+- Docker
 - Git and GitHub
 
-## Project Structure
+## Architecture
 
 ```text
-nodejs-demo-app/
-├── Jenkinsfile
-├── Dockerfile
-├── package.json
-├── package-lock.json
-├── server.js
-├── server.test.js
-├── .dockerignore
-├── .gitignore
-└── README.md
+Developer
+    |
+    v
+GitHub Repository
+    |
+    v
+Jenkins Pipeline
+    |
+    +--> Checkout
+    |
+    +--> Install Dependencies (npm ci)
+    |
+    +--> Run Automated Tests (npm test)
+    |
+    +--> Build Application Validation
+    |
+    v
+Pipeline Success
 ```
 
-## CI Pipeline Stages
+## Pipeline Stages
 
-1. Checkout – Retrieve source code from GitHub.
-2. Install Dependencies – Install packages using npm ci.
-3. Run Tests – Execute Jest automated tests.
-4. Build Application – Validate required application files.
+| Stage                | Description                          |
+| -------------------- | ------------------------------------ |
+| Checkout             | Retrieves source code from GitHub    |
+| Install Dependencies | Installs npm packages                |
+| Run Tests            | Executes Jest automated tests        |
+| Build Application    | Validates required application files |
 
-## Local Testing
+## Test Results
 
-Run the application tests:
+Local test execution:
 
-```bash
-npm test
-```
-
-Expected result: 2 tests passing.
+- Test suites passed: 1
+- Tests passed: 2
+- Tests failed: 0
 
 ## Jenkins Execution
 
-The Jenkins pipeline is configured using a declarative Jenkinsfile.
+- Jenkins job: `NodeJS-CI-Pipeline`
+- Build number: #1
+- Final status: SUCCESS
 
-Pipeline execution and screenshots will be added after successful verification.
+The Jenkins console confirmed:
 
-## Learning Outcomes
+`Finished: SUCCESS`
 
-- Jenkins installation and configuration.
-- Declarative pipeline syntax.
-- GitHub integration.
-- Automated testing.
-- CI/CD troubleshooting.
+## Key Learnings
 
-## Project Status
+- Installing and configuring Jenkins using Docker.
+- Understanding Jenkins plugins and tools.
+- Creating declarative Jenkins pipelines.
+- Integrating Jenkins with GitHub.
+- Automating Node.js testing.
+- Understanding pipeline execution and console logs.
 
-In progress – Jenkins pipeline verification pending.
+## Repository
+
+https://github.com/BhumikaBadiger/jenkins-nodejs-cicd
+
+## Status
+
+Completed – Jenkins pipeline executed successfully.
