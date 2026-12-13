@@ -81,3 +81,21 @@ https://github.com/BhumikaBadiger/jenkins-nodejs-cicd
 ## Status
 
 Completed – Jenkins pipeline executed successfully.
+
+## Project Screenshots
+
+### Jenkins Dashboard
+
+![Jenkins Dashboard](screenshots/01-jenkins-dashboard.png)
+
+### Pipeline Stages
+
+![Pipeline Stages](screenshots/02-pipeline-stages.png)
+
+### Successful Build
+
+![Successful Build](screenshots/03-build-success.png)
+
+### Jenkinsfile
+
+![Jenkinsfile](screenshots/04-pipeline-success.png)
