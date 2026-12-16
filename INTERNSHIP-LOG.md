@@ -131,6 +131,37 @@
 
 
 \---
+---
+
+## Day 04 – Git Version Control Workflow
+**Date:** 16 December 2026  
+**Status:** Completed
+
+### Work Completed
+- Practised Git branching and branch switching.
+- Created `dev` and `feature/health-check` branches.
+- Developed a Linux system health-check Bash script.
+- Created project documentation and `.gitignore`.
+- Pushed the feature branch to GitHub.
+- Created and merged Pull Request #1: feature/health-check → dev.
+- Created and merged Pull Request #2: dev → main.
+- Created and published Git version tag `v1.0.0`.
+
+### Technologies
+Git, GitHub, PowerShell, Bash.
+
+### Key Learning
+- Git branching strategies.
+- Feature-based development.
+- Pull Request review and merging.
+- Fast-forward synchronization.
+- Git tags and version management.
+
+### GitHub Repository
+https://github.com/BhumikaBadiger/DevOps-Internship
+
+### Version
+`v1.0.0`
 
 
 
