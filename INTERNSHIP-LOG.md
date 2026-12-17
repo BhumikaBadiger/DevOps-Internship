@@ -162,7 +162,33 @@ https://github.com/BhumikaBadiger/DevOps-Internship
 
 ### Version
 `v1.0.0`
+## Day 05 – Static Website Deployment Using GitHub Pages
 
+**Status:** Completed  
+**Date:** 17 December 2026
+
+### Objective
+Build and deploy a static website using HTML, CSS, GitHub Pages and GitHub Actions.
+
+### Tasks Completed
+- Created a responsive static website using HTML and CSS.
+- Designed About, Skills, Projects and Contact sections.
+- Created a dedicated `Day-05-GitHub-Pages` project folder.
+- Configured GitHub Actions for automated GitHub Pages deployment.
+- Successfully deployed the website.
+- Verified the live website.
+
+### Deployment
+Live URL: https://bhumikabadiger.github.io/DevOps-Internship/
+
+### Key Learning
+- Static website hosting using GitHub Pages.
+- GitHub Actions deployment workflows.
+- Artifact upload and deployment using GitHub Actions.
+- Organizing project documentation and screenshots.
+
+### Outcome
+Successfully deployed a static website through an automated GitHub Actions workflow.
 
 
 \## Upcoming Days
