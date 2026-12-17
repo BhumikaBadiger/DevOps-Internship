@@ -12,11 +12,19 @@ The static website is deployed successfully using **GitHub Pages** through GitHu
 - Deployed the website using `actions/deploy-pages`.
 - Verified successful deployment and website accessibility.
 
-### Screenshots
+## Screenshots
 
-- `screenshots/09-github-pages-deployment.png`
-- `screenshots/10-website-preview.png`
-- `screenshots/11-live-github-pages.png`
+### 1. GitHub Pages Deployment
+
+![Successful deployment](screenshots/09-github-pages-deployment.png)
+
+### 2. Website Preview
+
+![Website preview](screenshots/10-website-preview.png)
+
+### 3. Live Website
+
+![Live GitHub Pages website](screenshots/11-live-github-pages.png)
 
 ### Outcome
 
